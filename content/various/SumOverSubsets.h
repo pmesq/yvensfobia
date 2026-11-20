@@ -1,5 +1,5 @@
 /**
- * Author: Pedro Mesquita
+ * Author: Pedro Ferreira
  * Date: 2025-09-18
  * License: CC0
  * Source: https://usaco.guide/plat/dp-sos

@@ -1,6 +1,6 @@
 /**
- * Author: Yury Semenov
- * Date: 2020-10-04
+ * Author: Pedro Ferreira
+ * Date: 2025-09-11
  * License: CC0
  * Source: https://cp-algorithms.com/geometry/minkowski.html
  * Description: Computes the Minkowski sum $C$ of two convex polygons $A$ and $B$.

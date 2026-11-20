@@ -1,6 +1,6 @@
 /**
- * Author: Oscar Burga
- * Date: 2021-02-13
+ * Author: Pedro Ferreira
+ * Date: 2025-09-11
  * License: CC0
  * Source: https://cp-algorithms.com/geometry/halfplane-intersection.html
  * Description:\\

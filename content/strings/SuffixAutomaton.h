@@ -1,5 +1,5 @@
 /**
- * Author: Pedro Mesquita
+ * Author: Pedro Ferreira
  * Date: 2026-08-23
  * License: CC0
  * Source: https://cp-algorithms.com/string/suffix-automaton.html

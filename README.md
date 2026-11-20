@@ -18,6 +18,7 @@ List of contents added to this TRD which are not in KACTL.
 * [IndexedSet](./content/data-structures/IndexedSet.h)
 
 ### Geometry
+* [AntipodalPairs](./content/geometry/AntipodalPairs.h)
 * [MinkowskiSum](./content/geometry/MinkowskiSum.h)
 * [HalfPlaneIntersection](./content/geometry/HalfPlaneIntersection.h)
 
